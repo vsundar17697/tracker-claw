@@ -1,0 +1,13 @@
+{
+  "name": "ballot-fever",
+  "private": true,
+  "description": "Custom card packs, balance simulator and pass-the-phone companion for the board game SHASN.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "simulate": "node scripts/simulate.mjs",
+    "simulate:quick": "node scripts/simulate.mjs --quick",
+    "test": "node scripts/build.mjs && node --test test/*.test.mjs"
+  }
+}
